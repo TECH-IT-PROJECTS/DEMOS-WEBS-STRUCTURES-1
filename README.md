@@ -13,3 +13,11 @@ Demo de una marca de té frío que presenta sus sabores, productos, ingredientes
 [Ver la demo](https://fresh-cheres.vercel.app/)
 
 La propia web indica que es un sitio de demostración.
+
+# Prompts de CHERES
+
+Una colección de 59 prompts para impulsar la creatividad y el dinamismo en páginas web. Ofrece ideas para desarrollar dioramas, escenas interactivas en 3D, juguetes digitales y experiencias visuales con tecnologías como WebGL, WebGPU y Three.js.
+
+El catálogo incluye búsqueda, filtros y ejemplos de proyectos para explorar nuevas posibilidades de diseño y desarrollo web.
+
+**[Explorar Prompts de CHERES](https://prompts-by-cheres.vercel.app/)**
